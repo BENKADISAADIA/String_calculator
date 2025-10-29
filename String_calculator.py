@@ -1,2 +1,2 @@
-def String_calculator():
-    pass
+def String_calculator(numbers: str):
+    return 0
