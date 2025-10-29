@@ -1,3 +1,5 @@
 def String_calculator(number :str) -> int:
-    number =""
-    return 0
+     if number == "1":
+        return 1
+
+

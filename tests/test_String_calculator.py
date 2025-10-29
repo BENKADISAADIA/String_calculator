@@ -7,3 +7,6 @@ def test_String_calculator():
 
 
 
+def test_String_calculator_1():
+
+    String_calculator("1") == 1
