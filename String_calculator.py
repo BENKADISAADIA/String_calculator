@@ -7,3 +7,6 @@ def String_calculator(number :str) -> int:
 
     if number =="2":
         return 2
+
+    if number == "3":
+        return 3

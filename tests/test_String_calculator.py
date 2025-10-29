@@ -14,3 +14,6 @@ def test_String_calculator_1():
 def test_String_calculator_2():
 
     String_calculator("2") == 2
+def test_String_calculator_3():
+
+    String_calculator("3") == 3
